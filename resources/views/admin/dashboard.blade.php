@@ -339,14 +339,14 @@
 
                         data: {{ Illuminate\Support\Js::from($monthlyValues) }},
 
-                        borderColor: '#8B5CF6',
-                        backgroundColor: 'rgba(139, 92, 246, .15)',
-                        pointBackgroundColor: '#A78BFA',
-                        pointBorderColor: '#111827',
-                        pointRadius: 5,
-                        borderWidth: 3,
-                        tension: .3,
-                        fill: true
+                        borderColor: '#22D3EE',
+backgroundColor: 'rgba(6, 182, 212, .15)',
+pointBackgroundColor: '#67E8F9',
+pointBorderColor: '#0F172A',
+pointRadius: 5,
+borderWidth: 3,
+tension: .3,
+fill: true
                     }]
                 },
 
@@ -399,22 +399,22 @@
                         data: {{ Illuminate\Support\Js::from($categoryValues) }},
 
                         backgroundColor: [
-                            '#8B5CF6',
-                            '#3B82F6',
-                            '#10B981',
-                            '#F59E0B',
-                            '#EF4444',
-                            '#06B6D4',
-                            '#EC4899',
-                            '#84CC16',
-                            '#6366F1',
-                            '#F97316',
-                            '#64748B'
-                        ],
+    '#22D3EE',
+    '#3B82F6',
+    '#10B981',
+    '#F59E0B',
+    '#EF4444',
+    '#0D9488',
+    '#EC4899',
+    '#84CC16',
+    '#6366F1',
+    '#F97316',
+    '#64748B'
+],
 
-                        borderColor: '#111827',
-                        borderWidth: 3,
-                        hoverOffset: 5
+borderColor: '#0F172A',
+borderWidth: 3,
+hoverOffset: 5
                     }]
                 },
 

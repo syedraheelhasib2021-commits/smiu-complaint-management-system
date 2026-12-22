@@ -1,0 +1,638 @@
+/* ==================================================
+   SMIU Complaint Management System
+   Premium Midnight Blue & Cyan Theme
+================================================== */
+
+@media screen {
+
+/* ==========================================
+   1. Theme Variables
+========================================== */
+
+:root {
+    --portal-bg: #020617;
+    --portal-surface: #0F172A;
+    --portal-card: #1E293B;
+
+    --portal-accent: #06B6D4;
+    --portal-accent-hover: #22D3EE;
+    --portal-accent-light: #67E8F9;
+    --portal-accent-soft: rgba(6, 182, 212, 0.12);
+
+    --portal-blue: #3B82F6;
+    --portal-green: #10B981;
+    --portal-dark-green: #065F46;
+
+    --portal-text: #F8FAFC;
+    --portal-muted: #94A3B8;
+    --portal-border: #334155;
+
+    --portal-danger: #EF4444;
+    --portal-warning: #F59E0B;
+
+    --midnight-card: #111C30;
+
+    --shadow: 0 12px 35px rgba(0, 0, 0, 0.24);
+}
+
+/* Bootstrap colour integration */
+
+[data-bs-theme="dark"] {
+    --bs-body-bg: #020617;
+    --bs-body-bg-rgb: 2, 6, 23;
+
+    --bs-body-color: #F8FAFC;
+    --bs-body-color-rgb: 248, 250, 252;
+
+    --bs-secondary-color: #94A3B8;
+    --bs-secondary-bg: #0F172A;
+    --bs-tertiary-bg: #1E293B;
+
+    --bs-border-color: #334155;
+
+    --bs-link-color: #67E8F9;
+    --bs-link-color-rgb: 103, 232, 249;
+
+    --bs-link-hover-color: #CFFAFE;
+    --bs-link-hover-color-rgb: 207, 250, 254;
+}
+
+/* ==========================================
+   2. Global Appearance
+========================================== */
+
+body {
+    background: var(--portal-bg);
+    color: var(--portal-text);
+}
+
+a {
+    color: var(--portal-accent-light);
+}
+
+a:hover {
+    color: #CFFAFE;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #22D3EE;
+    outline-offset: 3px;
+}
+
+.text-accent {
+    color: var(--portal-accent-hover) !important;
+}
+
+.text-gradient {
+    background: linear-gradient(
+        100deg,
+        #22D3EE,
+        #60A5FA
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.eyebrow {
+    color: var(--portal-accent-light);
+    letter-spacing: 1.4px;
+}
+
+::selection {
+    background: #06B6D4;
+    color: #020617;
+}
+
+/* ==========================================
+   3. Branding
+========================================== */
+
+.brand-icon {
+    background: linear-gradient(
+        135deg,
+        #22D3EE,
+        #0891B2
+    );
+
+    color: #020617;
+    border: 1px solid rgba(103, 232, 249, 0.25);
+    box-shadow: 0 4px 16px rgba(6, 182, 212, 0.14);
+}
+
+.brand-name {
+    color: #F8FAFC;
+}
+
+.brand-caption {
+    color: #94A3B8;
+}
+
+/* ==========================================
+   4. Public Navigation
+========================================== */
+
+.portal-nav {
+    background: rgba(15, 23, 42, 0.96);
+    border-bottom: 1px solid var(--portal-border);
+}
+
+.portal-nav .nav-link:hover,
+.portal-nav .nav-link.active {
+    color: #67E8F9;
+    background: rgba(6, 182, 212, 0.10);
+}
+
+.navbar-toggler {
+    border-color: var(--portal-border);
+}
+
+/* ==========================================
+   5. Buttons
+========================================== */
+
+.btn-portal {
+    --bs-btn-disabled-color: #020617;
+    --bs-btn-disabled-bg: #06B6D4;
+    --bs-btn-disabled-border-color: #06B6D4;
+
+    background: #06B6D4;
+    border-color: #06B6D4;
+    color: #020617;
+
+    font-weight: 700;
+    box-shadow: 0 4px 14px rgba(6, 182, 212, 0.12);
+}
+
+.btn-portal:hover,
+.btn-portal:focus-visible,
+.btn-portal:active {
+    background: #22D3EE !important;
+    border-color: #22D3EE !important;
+    color: #020617 !important;
+}
+
+.btn-portal-outline {
+    color: #E2E8F0;
+    border-color: #334155;
+    background: transparent;
+}
+
+.btn-portal-outline:hover {
+    color: #67E8F9;
+    border-color: #06B6D4;
+    background: rgba(6, 182, 212, 0.10);
+}
+
+.btn-icon {
+    background: #1E293B;
+    border-color: #334155;
+    color: #F8FAFC;
+}
+
+.btn-icon:hover {
+    color: #22D3EE;
+    border-color: #06B6D4;
+    background: rgba(6, 182, 212, 0.10);
+}
+
+/* ==========================================
+   6. Homepage Hero
+========================================== */
+
+.hero-section {
+    background:
+        radial-gradient(
+            ellipse at 80% 20%,
+            rgba(6, 182, 212, 0.12),
+            transparent 48%
+        ),
+        var(--portal-bg);
+}
+
+.hero-tag {
+    color: #67E8F9;
+    background: rgba(6, 182, 212, 0.08);
+    border-color: rgba(6, 182, 212, 0.30);
+}
+
+.hero-preview {
+    background: rgba(15, 23, 42, 0.94);
+    border: 1px solid #334155;
+    box-shadow: var(--shadow);
+}
+
+.preview-row {
+    background: #1E293B;
+    border-color: #334155;
+}
+
+a.preview-row:hover {
+    border-color: rgba(6, 182, 212, 0.65);
+    background: #16273D;
+}
+
+/* ==========================================
+   7. Cards
+========================================== */
+
+.portal-card,
+.feature-card,
+.auth-card,
+.stat-card {
+    background: var(--midnight-card);
+    border: 1px solid var(--portal-border);
+    box-shadow: var(--shadow);
+}
+
+.feature-card:hover,
+.stat-card:hover {
+    border-color: rgba(6, 182, 212, 0.60);
+}
+
+.stat-value {
+    color: #F8FAFC;
+}
+
+.stat-label {
+    color: #94A3B8;
+}
+
+/* Keep existing icon class names compatible */
+
+.auth-icon,
+.icon-purple {
+    background: rgba(6, 182, 212, 0.14);
+    color: #67E8F9;
+}
+
+.icon-blue {
+    background: rgba(59, 130, 246, 0.14);
+    color: #93C5FD;
+}
+
+.icon-green {
+    background: rgba(16, 185, 129, 0.13);
+    color: #6EE7B7;
+}
+
+.icon-warning {
+    background: rgba(245, 158, 11, 0.14);
+    color: #FCD34D;
+}
+
+.icon-danger {
+    background: rgba(239, 68, 68, 0.14);
+    color: #FCA5A5;
+}
+
+/* ==========================================
+   8. Public Page Sections
+========================================== */
+
+.page-banner {
+    background:
+        radial-gradient(
+            ellipse at center top,
+            rgba(6, 182, 212, 0.09),
+            transparent 65%
+        ),
+        var(--portal-surface);
+}
+
+.step-number {
+    color: #67E8F9;
+    background: rgba(6, 182, 212, 0.10);
+    border-color: #06B6D4;
+}
+
+.cta-panel {
+    background: linear-gradient(
+        120deg,
+        #082F49,
+        #0F172A
+    );
+
+    border-color: rgba(6, 182, 212, 0.30);
+}
+
+/* ==========================================
+   9. Forms and Login Pages
+========================================== */
+
+.form-label {
+    color: #E2E8F0;
+}
+
+.form-control,
+.form-select {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border-color: #334155;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #1E293B;
+    color: #F8FAFC;
+    border-color: #06B6D4;
+
+    box-shadow: 0 0 0 3px
+        rgba(6, 182, 212, 0.14);
+}
+
+.form-control::placeholder {
+    color: #94A3B8;
+}
+
+.form-control:disabled,
+.form-select:disabled {
+    background: #172033;
+    color: var(--portal-muted);
+}
+
+.form-check-input:checked {
+    background-color: #0E7490;
+    border-color: #0E7490;
+}
+
+.form-check-input:focus {
+    border-color: #22D3EE;
+    box-shadow: 0 0 0 3px
+        rgba(6, 182, 212, 0.18);
+}
+
+/* Keep validation feedback visible */
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: var(--portal-danger);
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+    border-color: var(--portal-danger);
+
+    box-shadow: 0 0 0 3px
+        rgba(239, 68, 68, 0.16);
+}
+
+.form-text {
+    color: #94A3B8;
+}
+
+/* ==========================================
+   10. Dashboard Sidebar
+========================================== */
+
+.dashboard-sidebar {
+    background: #0F172A;
+    border-right: 1px solid #334155;
+}
+
+.sidebar-brand {
+    border-bottom-color: #334155;
+}
+
+.sidebar-heading {
+    color: #94A3B8;
+}
+
+.sidebar-link {
+    color: #CBD5E1;
+}
+
+.sidebar-link:hover {
+    color: #F8FAFC;
+    background: #1E293B;
+}
+
+.sidebar-link.active {
+    color: #67E8F9;
+    background: rgba(6, 182, 212, 0.14);
+
+    box-shadow: inset 3px 0 #06B6D4;
+}
+
+.sidebar-link.active i {
+    color: #22D3EE;
+}
+
+.sidebar-footer {
+    border-top-color: #334155;
+}
+
+.account-avatar {
+    background: rgba(6, 182, 212, 0.15);
+    color: #67E8F9;
+}
+
+/* ==========================================
+   11. Dashboard Header
+========================================== */
+
+.dashboard-main {
+    background: #020617;
+}
+
+.dashboard-header {
+    background: rgba(15, 23, 42, 0.96);
+    border-bottom-color: #334155;
+}
+
+.dashboard-content {
+    color: #F8FAFC;
+}
+
+/* ==========================================
+   12. Data Tables
+========================================== */
+
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: #E2E8F0;
+    --bs-table-border-color: #334155;
+
+    --bs-table-hover-bg:
+        rgba(6, 182, 212, 0.06);
+
+    --bs-table-hover-color: #F8FAFC;
+}
+
+.table > thead > tr > th {
+    background: #1E293B;
+    color: #94A3B8;
+}
+
+/* ==========================================
+   13. Complaint Status Badges
+========================================== */
+
+.status-pending {
+    color: #FCD34D;
+    background: rgba(245, 158, 11, 0.14);
+}
+
+.status-under_review {
+    color: #93C5FD;
+    background: rgba(59, 130, 246, 0.14);
+}
+
+.status-in_progress {
+    color: #67E8F9;
+    background: rgba(6, 182, 212, 0.15);
+}
+
+.status-resolved,
+.priority-low {
+    color: #6EE7B7;
+    background: rgba(16, 185, 129, 0.14);
+}
+
+.status-rejected,
+.priority-high {
+    color: #FCA5A5;
+    background: rgba(239, 68, 68, 0.14);
+}
+
+.priority-medium {
+    color: #FCD34D;
+    background: rgba(245, 158, 11, 0.14);
+}
+
+.status-withdrawn {
+    color: #CBD5E1;
+    background: rgba(148, 163, 184, 0.14);
+}
+
+/* ==========================================
+   14. Complaint Timeline and Empty States
+========================================== */
+
+.timeline {
+    border-left-color: #334155;
+}
+
+.timeline-marker {
+    background: #06B6D4;
+    border-color: #0F172A;
+    box-shadow: 0 0 0 2px #06B6D4;
+}
+
+.empty-state i {
+    color: #22D3EE;
+}
+
+/* ==========================================
+   15. FAQ Section
+========================================== */
+
+.accordion {
+    --bs-accordion-bg: #0F172A;
+    --bs-accordion-color: #94A3B8;
+
+    --bs-accordion-border-color: #334155;
+
+    --bs-accordion-btn-color: #F8FAFC;
+    --bs-accordion-btn-bg: #0F172A;
+
+    --bs-accordion-active-bg:
+        rgba(6, 182, 212, 0.10);
+
+    --bs-accordion-active-color: #67E8F9;
+
+    --bs-accordion-btn-focus-box-shadow: none;
+}
+
+/* ==========================================
+   16. Modals and Dropdowns
+========================================== */
+
+.modal-content,
+.dropdown-menu {
+    background: #0F172A;
+    color: #F8FAFC;
+    border-color: #334155;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: #334155;
+}
+
+.dropdown-item {
+    color: #CBD5E1;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    color: #67E8F9;
+    background: rgba(6, 182, 212, 0.10);
+}
+
+/* ==========================================
+   17. Pagination
+========================================== */
+
+.pagination {
+    --bs-pagination-bg: #0F172A;
+    --bs-pagination-color: #CBD5E1;
+    --bs-pagination-border-color: #334155;
+
+    --bs-pagination-hover-color: #67E8F9;
+    --bs-pagination-hover-bg: #1E293B;
+    --bs-pagination-hover-border-color: #06B6D4;
+
+    --bs-pagination-active-color: #020617;
+    --bs-pagination-active-bg: #06B6D4;
+    --bs-pagination-active-border-color: #06B6D4;
+
+    --bs-pagination-disabled-bg: #020617;
+
+    --bs-pagination-focus-color: #67E8F9;
+    --bs-pagination-focus-bg: #1E293B;
+
+    --bs-pagination-focus-box-shadow:
+        0 0 0 3px rgba(6, 182, 212, 0.15);
+}
+
+/* ==========================================
+   18. Footer
+========================================== */
+
+.portal-footer {
+    background: #0F172A;
+    border-top-color: #334155;
+}
+
+.footer-links a:hover {
+    color: #67E8F9;
+}
+
+/* ==========================================
+   19. Error Pages
+========================================== */
+
+.error-code {
+    color: #22D3EE;
+}
+
+/* ==========================================
+   20. Scrollbar
+========================================== */
+
+::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+}
