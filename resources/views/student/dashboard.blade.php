@@ -320,9 +320,8 @@
                     datasets: [{
                         data: @json($chartValues),
 
-                        backgroundColor: [
-                          backgroundColor: [
-   '#F59E0B',
+backgroundColor: [
+    '#F59E0B',
     '#3B82F6',
     '#22D3EE',
     '#10B981',
@@ -360,4 +359,4 @@ hoverOffset: 6
 
 @endif
 
-@endpush+
+@endpush

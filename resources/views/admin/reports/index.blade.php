@@ -833,12 +833,12 @@
                             data: reportData.monthly.values,
 
                             backgroundColor:
-                                'rgba(6, 182, 212, 0.75)'
+    'rgba(6, 182, 212, 0.75)',
 
-                            borderColor: '#06B6D4'
-                            borderWidth: 1,
-                            borderRadius: 6,
-                            maxBarThickness: 45
+borderColor: '#06B6D4',
+borderWidth: 1,
+borderRadius: 6,
+maxBarThickness: 45
                         }]
                     },
 
@@ -904,9 +904,9 @@
                                         || '#64748B'
                                 ),
 
-                            borderColor: '#0F172A'
-                            borderWidth: 3,
-                            hoverOffset: 6
+                            borderColor: '#0F172A',
+borderWidth: 3,
+hoverOffset: 6
                         }]
                     },
 
