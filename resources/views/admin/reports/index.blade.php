@@ -795,13 +795,13 @@
                 'rgba(148, 163, 184, 0.10)';
 
             const statusColors = {
-                'Pending': '#F59E0B',
-                'Under Review': '#3B82F6',
-                'In Progress': '#8B5CF6',
-                'Resolved': '#10B981',
-                'Rejected': '#EF4444',
-                'Withdrawn': '#64748B'
-            };
+    'Pending': '#F59E0B',
+    'Under Review': '#3B82F6',
+    'In Progress': '#22D3EE',
+    'Resolved': '#10B981',
+    'Rejected': '#EF4444',
+    'Withdrawn': '#64748B'
+};
 
             const priorityColors = {
                 'Low': '#10B981',
@@ -833,9 +833,9 @@
                             data: reportData.monthly.values,
 
                             backgroundColor:
-                                'rgba(139, 92, 246, 0.75)',
+                                'rgba(6, 182, 212, 0.75)'
 
-                            borderColor: '#8B5CF6',
+                            borderColor: '#06B6D4'
                             borderWidth: 1,
                             borderRadius: 6,
                             maxBarThickness: 45
@@ -904,7 +904,7 @@
                                         || '#64748B'
                                 ),
 
-                            borderColor: '#111827',
+                            borderColor: '#0F172A'
                             borderWidth: 3,
                             hoverOffset: 6
                         }]

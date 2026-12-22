@@ -16,16 +16,24 @@
 
     <title>@yield('title', 'Home') | SMIU CMS</title>
 
+    <!-- Bootstrap CSS -->
     <link
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet">
 
+    <!-- Bootstrap Icons -->
     <link
         href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
         rel="stylesheet">
 
+    <!-- Original stylesheet -->
     <link
         href="{{ asset('css/style.css') }}"
+        rel="stylesheet">
+
+    <!-- Premium Midnight Blue Theme -->
+    <link
+        href="{{ asset('css/midnight.css') }}?v=1"
         rel="stylesheet">
 
     @stack('styles')
@@ -36,10 +44,12 @@
 
     @yield('body')
 
+    <!-- Bootstrap JavaScript -->
     <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
     </script>
 
+    <!-- Existing Application JavaScript -->
     <script src="{{ asset('js/app.js') }}"></script>
 
     @stack('scripts')

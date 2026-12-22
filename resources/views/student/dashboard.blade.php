@@ -321,17 +321,18 @@
                         data: @json($chartValues),
 
                         backgroundColor: [
-                            '#F59E0B',
-                            '#3B82F6',
-                            '#8B5CF6',
-                            '#10B981',
-                            '#EF4444',
-                            '#64748B'
-                        ],
+                          backgroundColor: [
+   '#F59E0B',
+    '#3B82F6',
+    '#22D3EE',
+    '#10B981',
+    '#EF4444',
+    '#64748B'
+],
 
-                        borderColor: '#111827',
-                        borderWidth: 3,
-                        hoverOffset: 6
+borderColor: '#0F172A',
+borderWidth: 3,
+hoverOffset: 6
                     }]
                 },
 
